@@ -1,299 +1,1323 @@
 #EXTM3U
-#=====================【央视频道】=====================
-
-#EXTINF:-1 group-title="央视频道",CCTV-1
+#EXTINF:-1 group-title="📺央视频道",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-2
-http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-3
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-4
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://198.204.228.26/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
 http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-7
-http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-8
-http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-8K
-http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-10
-http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-11
-http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-12
-http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-13
-http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-14
-http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-15
-http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-17
-http://74.91.26.218:82/live/cctv17hd.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-16
-http://74.91.26.218:82/live/cctv16hd.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN
-https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN Documentary
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN Documentary
-https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN
-https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN纪录
-https://0472.org/hls/cgtnd.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN阿语
-https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 group-title="China",CCTV-2 财经
-http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-3 综艺
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-4 中文国际（亚）
-http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-7 国防军事
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://192.151.150.154/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://107.150.60.122/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5+
+http://120.76.248.139/live/bfgd/4200000246.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-6
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-8 电视剧
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
+http://107.150.60.122/live/cctv4hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
+http://173.208.212.130:8181/1080p/cctv4.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
+http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-9 纪录
+#EXTINF:-1 group-title="📺央视频道",CCTV-9
 http://74.91.26.218:82/live/cctv9hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-10 科教
-http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-11 戏曲
-http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-12 社会与法
+#EXTINF:-1 group-title="📺央视频道",CCTV-9
+http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
+http://120.76.248.139/live/bfgd/4200000067.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-13 新闻
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-14 少儿
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-10
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-15 音乐
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 group-title="China",CCTV-17 农业农村
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://198.204.228.26/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CETV-1
+http://120.76.248.139/live/bfgd/4200000135.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-17
 http://74.91.26.218:82/live/cctv17hd.m3u8
-#EXTINF:-1 group-title="China",FZTV-1 News 新闻综合频道
-http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 group-title="China",FZTV-3 Lifestyle Channel 生活频道
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 group-title="China",FZTV-4 Children 少儿频道
-http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 group-title="央视频道",VOA美国之音
-https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州新闻综合
-http://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州社会经济
-http://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州文化生活
-http://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州生活资讯
-http://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州4K
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",苏州4K
-https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",武进新闻 (576p) [Not 24/7]
-https://live.wjyanghu.com/live/CH1.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",武进生活 (576p) [Not 24/7]
-https://live.wjyanghu.com/live/CH2.m3u8
-#EXTINF:-1 group-title="江苏省地方电视频道",Jiangsu Public & News Channel
-https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",上虞1新闻综合 (720p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",上虞3新商都 (720p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",上虞經濟文化 (720p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",之江纪录
-https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",余姚姚江文化
-https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",余姚新闻综合
-https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",嵊州综合 (720p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",新昌休闲影视 (1080p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",新昌新聞綜合 (1080p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江 Ⅰ 绍兴影视
-http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江 Ⅰ 绍兴综合
-http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江国际
-https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江教科
-https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江新闻
-https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江民生
-https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江经济
-https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",浙江钱江
-https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
-#EXTINF:-1 group-title="浙江省地方电视频道",Zhejiang TV International
-https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
-#EXTINF:-1 group-title="卫视",东方卫视4K
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",Ando TV
-http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",Bread TV面包台
-https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",潮州公共频道
-http://113.64.146.48:1688/hls/4/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",赤峰综合新闻频道
-http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",楚雄新闻频道［非24小时播出］
-http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",CND影视中学频道
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",东莞综合新闻频道
-http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-#EXTINF:-1 group-title="省 / 地方电视频道",东莞综合新闻频道
-https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",广西综艺旅游频道
-http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 group-title="省 / 地方电视频道",哈尔滨综合新闻频道
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-#EXTINF:-1 group-title="省 / 地方电视频道",哈尔滨电影频道
-https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",河北 TV
-https://event.pull.hebtv.com/live/live101.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",湖南 TV
+#EXTINF:-1 group-title="📺央视频道",CETV-3
+http://198.204.228.26/live/cetv3.m3u8
+#EXTINF:-1 group-title="📺央视频道",CETV-1
+http://198.204.228.26/live/cetv1hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CETV-3
+http://107.150.60.122/live/cetv3.m3u8
+#EXTINF:-1 group-title="📡卫视频道",广东卫视
+http://120.76.248.139/live/bfgd/4200000092.m3u8
+#EXTINF:-1 group-title="📡卫视频道",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 group-title="📡卫视频道",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="💰央视付费频道",文化精品
+http://107.150.60.122/live/ysjp.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖南卫视
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 group-title="💰央视付费频道",第一剧场
+http://107.150.60.122/live/dyjc.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",荆门综合新闻频道
-https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
-#EXTINF:-1 group-title="省 / 地方电视频道",康巴 TV
-http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",内蒙古电视台（1080i）[非全天候播出]
+#EXTINF:-1 group-title="💰央视付费频道",风云剧场
+http://173.208.212.130:8181/720p/fyjc.m3u8
+#EXTINF:-1 group-title="💰央视付费频道",央视台球
+http://107.150.60.122/live/ystq.m3u8
+#EXTINF:-1 group-title="📡卫视频道",北京卫视
+http://120.76.248.139/live/bfgd/4200000083.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖北卫视
+http://120.76.248.139/live/bfgd/4200000102.m3u8
+#EXTINF:-1 group-title="📡卫视频道",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",广东卫视
+http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
+http://120.76.248.139/live/bfgd/4200000095.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖南卫视
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖南卫视
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",湖北卫视
+http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",北京卫视
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",东南卫视
+http://120.76.248.139/live/bfgd/4200000483.m3u8
+#EXTINF:-1 group-title="📡卫视频道",甘肃卫视
+http://120.76.248.139/live/bfgd/4200000119.m3u8
+#EXTINF:-1 group-title="📡卫视频道",安徽卫视
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",安徽卫视
+http://204.12.221.218:8181/3m1080p/ahws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",安徽卫视
+http://107.150.60.122/live/ahwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",广西卫视
+http://120.76.248.139/live/bfgd/4200000116.m3u8
+#EXTINF:-1 group-title="📡卫视频道",重庆卫视
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",东方卫视
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",东南卫视
+http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",河北卫视
+http://120.76.248.139/live/bfgd/4200000108.m3u8
+#EXTINF:-1 group-title="📡卫视频道",广西卫视
+http://198.204.228.26/live/gxwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",广西卫视
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",贵州卫视
+http://204.12.221.218:8181/3m1080p/gzws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",海南卫视
+http://120.76.248.139/live/bfgd/4200000473.m3u8
+#EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",内蒙古 TV 2 蒙古文化频道（1080i）[非全天候播出]
-http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",四平 TV
-http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 group-title="省 / 地方电视频道",四平 TV
-http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",通化 TV
-http://139.211.217.79:9004/hls/75/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 2
-http://110.153.180.106:55555/out_3/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 2
-https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 2
-https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 3
-http://110.153.180.106:55555/out_2/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆g TV 3
-http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 3
-http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 3
-https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV 8
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 group-title="省 / 地方电视频道",新疆 TV Tibetan
-https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",江津新闻综合
-http://222.179.155.21:1935/ch1.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",江津经济生活
-http://222.179.155.21:1935/ch0.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",古县综合
-https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
-#EXTINF:-1 group-title="省 / 地方电视频道",祁门综合
-http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-#EXTINF:-1 group-title="省 / 地方电视频道",广西国际
-https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",湖南经济频道*
-https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",吉林市频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",吉林生活频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",吉林电影频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",吉林乡村频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",兰州新闻综合频道
-https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",兰州文化旅游频道
-https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",通化电视台
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",西藏卫视汉语频道
-https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",云霄综合
-https://live.zzyxxw.com:2443/live/xwzh.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",任丘综合
-https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",平泉综合
-https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",文山综合
-http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",文山州公共
-http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",文山州新闻综合
-http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund
-#EXTINF:-1 group-title="省 / 地方电视频道",昌黎综合
-https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",清河经济综艺
-https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",邯郸公共频道
-https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",邯郸科技教育
-https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",长子综合
-https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
-#EXTINF:-1 group-title="省 / 地方电视频道",兴隆综合
-https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",农安新闻综合
-https://stream2.jlntv.cn/naxw/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",前郭综合
-https://stream2.jlntv.cn/qg/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",吉林市新闻综合
-https://stream2.jlntv.cn/jilin1/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",四平新闻综合
-https://stream2.jlntv.cn/sptv/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",延边新闻综合
-https://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",松原新闻综合
-https://stream2.jlntv.cn/sytv/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",白城新闻综合
-https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",白山新闻综合
-https://stream2.jlntv.cn/baishan1/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",辽源新闻综合
-https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",通化新闻
-https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",长春综合
-https://stream2.jlntv.cn/jlcc/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",集安综合 [Geo‑blocked]
-https://stream2.jlntv.cn/ja/sd/live.m3u8
-#EXTINF:-1 group-title="省 / 地方电视频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-
-#=====================【电视剧频道】=====================
-#EXTINF:-1 group-title="电视剧频道",雪豹
-https://live.ottiptv.cc/huya/29580970
-#EXTINF:-1 group-title="电视剧频道",士兵突击
-https://live.ottiptv.cc/huya/11342430
-#EXTINF:-1 group-title="电视剧频道",康熙王朝
-https://live.ottiptv.cc/huya/11352940
-https://live.ottiptv.cc/douyu/3113309
-#EXTINF:-1 group-title="电视剧频道",三国演义
-https://live.ottiptv.cc/huya/11602081
-#EXTINF:-1 group-title="电视剧频道",西游记
-https://live.ottiptv.cc/huya/26355861
-#EXTINF:-1 group-title="电视剧频道",康熙微服私访记
-https://live.ottiptv.cc/huya/11342418
-#EXTINF:-1 group-title="电视剧频道",如懿传
-https://live.ottiptv.cc/huya/29465868
-#EXTINF:-1 group-title="电视剧频道",芈月传
-https://live.ottiptv.cc/huya/11352975
-#=====================【埋堆堆频道】=====================
-#EXTINF:-1 group-title="埋堆堆频道",射雕英雄传
-https://live.metshop.top/huya/23824164
-#EXTINF:-1 group-title="埋堆堆频道",活佛济公3
-https://live.metshop.top/huya/23903123
-IQU
+#EXTINF:-1 group-title="📡卫视频道",江苏卫视
+http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",江西卫视
+http://107.150.60.122/live/jxwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",辽宁卫视
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",青海卫视
+http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 group-title="📡卫视频道",辽宁卫视
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",宁夏卫视
+http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",辽宁卫视
+http://204.12.221.218:8181/3m1080p/lnws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",山东卫视
+http://120.76.248.139/live/bfgd/4200000099.m3u8
+#EXTINF:-1 group-title="📡卫视频道",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",宁夏卫视
+http://198.204.228.26/live/nxws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",山东卫视
+http://107.150.60.122/live/sdwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",山西卫视
+http://107.150.60.122/live/sxwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",深圳卫视
+http://120.76.248.139/live/bfgd/4200000100.m3u8
+#EXTINF:-1 group-title="📡卫视频道",山东卫视
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",山西卫视
+http://204.12.221.218:8181/3m1080p/sxws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",陕西卫视
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",四川卫视
+http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",陕西卫视
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",深圳卫视
+http://107.150.60.122/live/szwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",西藏卫视
+http://120.76.248.139/live/bfgd/4200000121.m3u8
+#EXTINF:-1 group-title="📡卫视频道",三沙卫视
+http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",云南卫视
+http://120.76.248.139/live/bfgd/4200000482.m3u8
+#EXTINF:-1 group-title="📡卫视频道",西藏卫视
+http://107.150.60.122/live/xzws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",三沙卫视
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 group-title="📡卫视频道",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江经济生活
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江教育
+http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江民生
+http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+#EXTINF:-1 group-title="📡卫视频道",天津卫视
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江经济生活
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江新闻
+http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
+#EXTINF:-1 group-title="📡卫视频道",云南卫视
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 group-title="📡卫视频道",云南卫视
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江经济
+http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江教科
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 group-title="📡卫视频道",新疆卫视
+http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",之江纪录
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江经济
+http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江教科
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江国际
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江经视
+http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江数码时代
+http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江公共新闻
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+#EXTINF:-1 group-title="☘️广东频道",大湾区卫视
+http://107.150.60.122/live/nfws.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江公共新闻
+http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",象山综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江休闲台
+http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",象山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",青田电视台
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",缙云新闻综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",文成新闻综合
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",普陀新闻综合
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",普陀电视台
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",中国蓝新闻
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",海宁新闻综合
+https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 group-title="☘️江苏频道",苏州4k
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+#EXTINF:-1 group-title="☘️江苏频道",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+#EXTINF:-1 group-title="☘️上海频道",新闻综合
+https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
+#EXTINF:-1 group-title="☘️重庆频道",万州三峡移民
+http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
+#EXTINF:-1 group-title="☘️江苏频道",苏州新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+#EXTINF:-1 group-title="☘️北京频道",北京科教
+http://120.76.248.139/live/bfgd/4200000113.m3u8
+#EXTINF:-1 group-title="☘️江苏频道",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 group-title="☘️江苏频道",苏州社会经济
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 group-title="☘️辽宁频道",辽宁影视剧
+http://120.76.248.139/live/bfgd/4200000070.m3u8
+#EXTINF:-1 group-title="☘️辽宁频道",辽宁教育青少
+http://120.76.248.139/live/bfgd/4200000075.m3u8
+#EXTINF:-1 group-title="☘️辽宁频道",辽宁生活
+http://120.76.248.139/live/bfgd/4200000073.m3u8
+#EXTINF:-1 group-title="☘️辽宁频道",朝阳新闻综合
+http://120.76.248.139/live/bfgd/4200000282.m3u8
+#EXTINF:-1 group-title="☘️辽宁频道",辽宁经济
+http://120.76.248.139/live/bfgd/4200000480.m3u8
+#EXTINF:-1 group-title="☘️上海频道",上海第一财经
+https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️上海频道",第一财经
+http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️北京频道",北京新闻
+https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️上海频道",都市剧场
+https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️四川频道",井研综合
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 group-title="☘️四川频道",剑阁综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西新闻
+http://198.204.228.26/live/gxxw.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西新闻
+http://107.150.60.122/live/gxxw.m3u8
+#EXTINF:-1 group-title="☘️四川频道",名山综合
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+#EXTINF:-1 group-title="☘️广西频道",南宁影视娱乐
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西新闻
+http://192.151.150.154/live/gxxw.m3u8
+#EXTINF:-1 group-title="☘️四川频道",广元公共
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
+#EXTINF:-1 group-title="☘️四川频道",荥经综合
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 group-title="☘️四川频道",金川新闻综合
+http://139.203.180.9:90/live/zhxw.m3u8
+#EXTINF:-1 group-title="☘️四川频道",青川综合
+http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+#EXTINF:-1 group-title="☘️四川频道",雅安新闻综合
+https://play.yunxya.com/channellive/xinwen.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西国际
+http://107.150.60.122/live/gxgj.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西国际
+http://192.151.150.154/live/gxgj.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",嘉峪关综合
+http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 group-title="☘️福建频道",厦门卫视
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 group-title="☘️福建频道",厦门卫视
+http://107.150.60.122/live/xmws.m3u8
+#EXTINF:-1 group-title="☘️福建频道",厦门卫视
+http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",张掖新闻综合
+https://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",天祝综合
+https://play.kankanlive.com/live/1656487214793905.m3u8
+#EXTINF:-1 group-title="☘️福建频道",福建经济
+http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️广西频道",广西国际
+http://198.204.228.26/live/gxgj.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",永昌综合
+https://play.kankanlive.com/live/1652755738635915.m3u8
+#EXTINF:-1 group-title="☘️福建频道",福建新闻
+http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",甘肃经济
+https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8
+#EXTINF:-1 group-title="☘️甘肃频道",甘肃都市
+https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
+#EXTINF:-1 group-title="☘️安徽频道",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8
+#EXTINF:-1 group-title="☘️吉林频道",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 group-title="☘️安徽频道",广德生活
+https://live.gdtv.ah.cn/live/newsTV.m3u8
+#EXTINF:-1 group-title="☘️吉林频道",延边卫视
+https://srs.iyb983.cn:443/video/CYS/index.m3u8
+#EXTINF:-1 group-title="☘️黑龙江频道",七台河新闻综合
+http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+#EXTINF:-1 group-title="☘️吉林频道",吉林乡村
+https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
+#EXTINF:-1 group-title="🌊港·澳·台",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 group-title="🌊港·澳·台",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 group-title="🌊港·澳·台",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="🎬电影频道",CHC家庭影院
+http://192.151.150.154/live/chcjt.m3u8
+#EXTINF:-1 group-title="🎬电影频道",CHC家庭影院
+http://107.150.60.122/live/chcjt.m3u8
+#EXTINF:-1 group-title="🎬电影频道",CHC动作电影
+http://107.150.60.122/live/chcdz.m3u8
+#EXTINF:-1 group-title="🎬电影频道",CHC家庭影院
+http://198.204.228.26/live/chcjt.m3u8
+#EXTINF:-1 group-title="🏛经典剧场",水浒传
+http://173.208.234.146/live/vlshz.m3u8
+#EXTINF:-1 group-title="🏀体育频道",天元围棋
+http://204.12.221.218:8181/3m1080p/gztywq.m3u8
+#EXTINF:-1 group-title="🏛经典剧场",西游记
+http://173.208.234.146/live/vlxyj.m3u8
+#EXTINF:-1 group-title="🎵音乐频道",音乐现场
+https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
+#EXTINF:-1 group-title="🏛经典剧场",闯关东
+http://173.208.234.146/live/lbchuangguandong.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-1HD
+http://107.150.60.122/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-2HD
+http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4HD
+http://107.150.60.122/live/cctv4hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-3HD
+http://107.150.60.122/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-5HD
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-6HD
+http://107.150.60.122/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-7HD
+http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8HD
+http://107.150.60.122/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-15HD
+http://107.150.60.122/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-16HD
+http://107.150.60.122/live/cctv16hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-17HD
+http://107.150.60.122/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-5+HD
+http://107.150.60.122/live/cctv5p.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-13HD
+http://107.150.60.122/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-10HD
+http://107.150.60.122/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-11HD
+http://107.150.60.122/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8K超高清
+http://107.150.60.122/live/cctv8k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4K超高清
+http://107.150.60.122/live/cctv4k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-2HD
+http://192.151.150.154/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4HD
+http://192.151.150.154/live/cctv4hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-10HD
+http://192.151.150.154/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-17HD
+http://192.151.150.154/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4K超高清
+http://192.151.150.154/live/cctv4k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-3HD
+http://198.204.228.26/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4HD
+http://198.204.228.26/live/cctv4hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8K超高清
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-1HD
+http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-6HD
+http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8HD
+http://198.204.228.26/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-第一剧场
+http://198.204.228.26/live/dyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云剧场
+http://198.204.228.26/live/fyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-电视指南
+http://198.204.228.26/live/dszn.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4K超高清
+http://198.204.228.26/live/cctv4k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8K超高清
+http://198.204.228.26/live/cctv8k.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云音乐
+http://198.204.228.26/live/fyyy.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云足球
+http://198.204.228.26/live/fyzq.m3u8
+#EXTINF:-1 group-title="未分组",BTV新闻
+http://103.72.172.253:8041/hls/382837277/index.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-高尔夫网球
+http://198.204.228.26/live/gefwq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-世界地理
+http://198.204.228.26/live/sjdl.m3u8
+#EXTINF:-1 group-title="未分组",BTV科教
+http://103.72.172.253:8041/hls/347295318/index.m3u8
+#EXTINF:-1 group-title="未分组",BTV文艺
+http://103.72.172.253:8041/hls/346478234/index.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-兵器科技
+http://198.204.228.26/live/gfjs.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-怀旧剧场
+http://198.204.228.26/live/hjjc.m3u8
+#EXTINF:-1 group-title="未分组",BTV影视
+http://103.72.172.253:8041/hls/357945484/index.m3u8
+#EXTINF:-1 group-title="未分组",BTV财经
+http://103.72.172.253:8041/hls/358948176/index.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视台球
+http://198.204.228.26/live/ystq.m3u8
+#EXTINF:-1 group-title="未分组",BTV生活
+http://103.72.172.253:8041/hls/366415771/index.m3u8
+#EXTINF:-1 group-title="未分组",KAKU少儿
+http://103.72.172.253:8041/hls/385413834/index.m3u8
+#EXTINF:-1 group-title="未分组",北京卫视
+http://103.72.172.253:8041/hls/345649569/index.m3u8
+#EXTINF:-1 group-title="未分组",CHC动作电影
+http://107.150.60.122/live/chcdz.m3u8
+#EXTINF:-1 group-title="未分组",CHC影迷电影
+http://107.150.60.122/live/chchd.m3u8
+#EXTINF:-1 group-title="未分组",CHC家庭影院
+http://107.150.60.122/live/chcjt.m3u8
+#EXTINF:-1 group-title="未分组",重温经典
+http://107.150.60.122/live/cwjd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-电视指南
+http://107.150.60.122/live/dszn.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-第一剧场
+http://107.150.60.122/live/dyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云剧场
+http://107.150.60.122/live/fyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云音乐
+http://107.150.60.122/live/fyyy.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云足球
+http://107.150.60.122/live/fyzq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-高尔夫网球
+http://107.150.60.122/live/gefwq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-兵器科技
+http://107.150.60.122/live/gfjs.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-怀旧剧场
+http://107.150.60.122/live/hjjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-世界地理
+http://107.150.60.122/live/sjdl.m3u8
+#EXTINF:-1 group-title="未分组",北京卡酷少儿
+http://107.150.60.122/live/btvkk.m3u8
+#EXTINF:-1 group-title="未分组",重庆卫视HD
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视台球
+http://107.150.60.122/live/ystq.m3u8
+#EXTINF:-1 group-title="未分组",天元围棋
+http://107.150.60.122/live/gztywq.m3u8
+#EXTINF:-1 group-title="未分组",北京卫视HD
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 group-title="未分组",东方卫视HD
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 group-title="未分组",东南卫视HD
+http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 group-title="未分组",贵州卫视HD
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="未分组",广东卫视HD
+http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 group-title="未分组",广西卫视HD
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 group-title="未分组",湖北卫视HD
+http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 group-title="未分组",湖南卫视HD
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 group-title="未分组",江苏卫视HD
+http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 group-title="未分组",辽宁卫视HD
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 group-title="未分组",宁夏卫视
+http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 group-title="未分组",内蒙古卫视
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 group-title="未分组",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 group-title="未分组",陕西卫视HD
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="未分组",三沙卫视
+http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 group-title="未分组",天津卫视HD
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="未分组",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 group-title="未分组",云南卫视HD
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 group-title="未分组",浙江卫视HD
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-卫生健康
+http://107.150.60.122/live/wsjk.m3u8
+#EXTINF:-1 group-title="未分组",广东新闻
+http://107.150.60.122/live/gdxw.m3u8
+#EXTINF:-1 group-title="未分组",广东少儿
+http://107.150.60.122/live/gdtvs5.m3u8
+#EXTINF:-1 group-title="未分组",广东民生
+http://107.150.60.122/live/gdgg.m3u8
+#EXTINF:-1 group-title="未分组",广东珠江
+http://107.150.60.122/live/gdzj.m3u8
+#EXTINF:-1 group-title="未分组",广东体育
+http://107.150.60.122/live/gdty.m3u8
+#EXTINF:-1 group-title="未分组",广西影视
+http://107.150.60.122/live/gxys.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视文化精品
+http://107.150.60.122/live/ysjp.m3u8
+#EXTINF:-1 group-title="未分组",广西综艺旅游
+http://107.150.60.122/live/gxzy.m3u8
+#EXTINF:-1 group-title="未分组",广西都市
+http://107.150.60.122/live/gxds.m3u8
+#EXTINF:-1 group-title="未分组",广西新闻
+http://107.150.60.122/live/gxxw.m3u8
+#EXTINF:-1 group-title="未分组",湖南娱乐
+http://107.150.60.122/live/hnyl.m3u8
+#EXTINF:-1 group-title="未分组",成龙电影
+http://107.150.60.122/live/lbcl.m3u8
+#EXTINF:-1 group-title="未分组",湖南教育
+http://107.150.60.122/live/hnjy.m3u8
+#EXTINF:-1 group-title="未分组",江西新闻频道
+http://107.150.60.122/live/jxtv7.m3u8
+#EXTINF:-1 group-title="未分组",广西国际
+http://107.150.60.122/live/gxgj.m3u8
+#EXTINF:-1 group-title="未分组",林正英影院
+http://107.150.60.122/live/lblzy.m3u8
+#EXTINF:-1 group-title="未分组",周星驰电影
+http://107.150.60.122/live/lbzxc.m3u8
+#EXTINF:-1 group-title="未分组",CHC影迷电影
+http://192.151.150.154/live/chchd.m3u8
+#EXTINF:-1 group-title="未分组",CHC动作电影
+http://192.151.150.154/live/chcdz.m3u8
+#EXTINF:-1 group-title="未分组",CHC家庭影院
+http://192.151.150.154/live/chcjt.m3u8
+#EXTINF:-1 group-title="未分组",重温经典
+http://192.151.150.154/live/cwjd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-电视指南
+http://192.151.150.154/live/dszn.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-第一剧场
+http://192.151.150.154/live/dyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云剧场
+http://192.151.150.154/live/fyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云音乐
+http://192.151.150.154/live/fyyy.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云足球
+http://192.151.150.154/live/fyzq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-高尔夫网球
+http://192.151.150.154/live/gefwq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-世界地理
+http://192.151.150.154/live/sjdl.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-兵器科技
+http://192.151.150.154/live/gfjs.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-怀旧剧场
+http://192.151.150.154/live/hjjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视台球
+http://192.151.150.154/live/ystq.m3u8
+#EXTINF:-1 group-title="未分组",重庆卫视HD
+http://192.151.150.154/live/cqwshd.m3u8
+#EXTINF:-1 group-title="未分组",天元围棋
+http://192.151.150.154/live/gztywq.m3u8
+#EXTINF:-1 group-title="未分组",北京卫视HD
+http://192.151.150.154/live/bjwshd.m3u8
+#EXTINF:-1 group-title="未分组",广东卫视HD
+http://192.151.150.154/live/gdwshd.m3u8
+#EXTINF:-1 group-title="未分组",广西卫视HD
+http://192.151.150.154/live/gxwshd.m3u8
+#EXTINF:-1 group-title="未分组",湖北卫视HD
+http://192.151.150.154/live/hbwshd.m3u8
+#EXTINF:-1 group-title="未分组",贵州卫视HD
+http://192.151.150.154/live/gzwshd.m3u8
+#EXTINF:-1 group-title="未分组",湖南卫视HD
+http://192.151.150.154/live/hnwshd.m3u8
+#EXTINF:-1 group-title="未分组",北京卡酷少儿
+http://192.151.150.154/live/btvkk.m3u8
+#EXTINF:-1 group-title="未分组",陕西卫视HD
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 group-title="未分组",青海卫视
+http://192.151.150.154/live/qhws.m3u8
+#EXTINF:-1 group-title="未分组",辽宁卫视HD
+http://192.151.150.154/live/lnwshd.m3u8
+#EXTINF:-1 group-title="未分组",内蒙古卫视
+http://192.151.150.154/live/nmgws.m3u8
+#EXTINF:-1 group-title="未分组",三沙卫视
+http://192.151.150.154/live/ssws.m3u8
+#EXTINF:-1 group-title="未分组",山西卫视HD
+http://192.151.150.154/live/sxwshd.m3u8
+#EXTINF:-1 group-title="未分组",四川卫视HD
+http://192.151.150.154/live/scwshd.m3u8
+#EXTINF:-1 group-title="未分组",天津卫视HD
+http://192.151.150.154/live/tjwshd.m3u8
+#EXTINF:-1 group-title="未分组",山东卫视HD
+http://192.151.150.154/live/sdwshd.m3u8
+#EXTINF:-1 group-title="未分组",宁夏卫视
+http://192.151.150.154/live/nxws.m3u8
+#EXTINF:-1 group-title="未分组",云南卫视HD
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视文化精品
+http://192.151.150.154/live/ysjp.m3u8
+#EXTINF:-1 group-title="未分组",广东少儿
+http://192.151.150.154/live/gdtvs5.m3u8
+#EXTINF:-1 group-title="未分组",广西影视
+http://192.151.150.154/live/gxys.m3u8
+#EXTINF:-1 group-title="未分组",广东民生
+http://192.151.150.154/live/gdgg.m3u8
+#EXTINF:-1 group-title="未分组",广东珠江
+http://192.151.150.154/live/gdzj.m3u8
+#EXTINF:-1 group-title="未分组",广西新闻
+http://192.151.150.154/live/gxxw.m3u8
+#EXTINF:-1 group-title="未分组",新疆卫视
+http://192.151.150.154/live/xjws.m3u8
+#EXTINF:-1 group-title="未分组",广西都市
+http://192.151.150.154/live/gxds.m3u8
+#EXTINF:-1 group-title="未分组",广西综艺旅游
+http://192.151.150.154/live/gxzy.m3u8
+#EXTINF:-1 group-title="未分组",广西国际
+http://192.151.150.154/live/gxgj.m3u8
+#EXTINF:-1 group-title="未分组",成龙电影
+http://192.151.150.154/live/lbcl.m3u8
+#EXTINF:-1 group-title="未分组",湖南娱乐
+http://192.151.150.154/live/hnyl.m3u8
+#EXTINF:-1 group-title="未分组",湖南教育
+http://192.151.150.154/live/hnjy.m3u8
+#EXTINF:-1 group-title="未分组",江西新闻频道
+http://192.151.150.154/live/jxtv7.m3u8
+#EXTINF:-1 group-title="未分组",CHC影迷电影
+http://198.204.228.26/live/chchd.m3u8
+#EXTINF:-1 group-title="未分组",林正英影院
+http://192.151.150.154/live/lblzy.m3u8
+#EXTINF:-1 group-title="未分组",CHC家庭影院
+http://198.204.228.26/live/chcjt.m3u8
+#EXTINF:-1 group-title="未分组",周星驰电影
+http://192.151.150.154/live/lbzxc.m3u8
+#EXTINF:-1 group-title="未分组",北京卡酷少儿
+http://198.204.228.26/live/btvkk.m3u8
+#EXTINF:-1 group-title="未分组",重温经典
+http://198.204.228.26/live/cwjd.m3u8
+#EXTINF:-1 group-title="未分组",北京纪实科教
+http://198.204.228.26/live/btv3.m3u8
+#EXTINF:-1 group-title="未分组",北京卫视HD
+http://198.204.228.26/live/bjwshd.m3u8
+#EXTINF:-1 group-title="未分组",广东卫视HD
+http://198.204.228.26/live/gdwshd.m3u8
+#EXTINF:-1 group-title="未分组",重庆卫视HD
+http://198.204.228.26/live/cqwshd.m3u8
+#EXTINF:-1 group-title="未分组",天元围棋
+http://198.204.228.26/live/gztywq.m3u8
+#EXTINF:-1 group-title="未分组",安徽卫视HD
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 group-title="未分组",贵州卫视HD
+http://198.204.228.26/live/gzwshd.m3u8
+#EXTINF:-1 group-title="未分组",东南卫视HD
+http://198.204.228.26/live/dnwshd.m3u8
+#EXTINF:-1 group-title="未分组",江西卫视HD
+http://198.204.228.26/live/jxwshd.m3u8
+#EXTINF:-1 group-title="未分组",湖北卫视HD
+http://198.204.228.26/live/hbwshd.m3u8
+#EXTINF:-1 group-title="未分组",江苏卫视HD
+http://198.204.228.26/live/jswshd.m3u8
+#EXTINF:-1 group-title="未分组",辽宁卫视HD
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 group-title="未分组",内蒙古卫视
+http://198.204.228.26/live/nmgws.m3u8
+#EXTINF:-1 group-title="未分组",四川卫视HD
+http://198.204.228.26/live/scwshd.m3u8
+#EXTINF:-1 group-title="未分组",山东卫视HD
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 group-title="未分组",三沙卫视
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 group-title="未分组",深圳卫视HD
+http://198.204.228.26/live/szwshd.m3u8
+#EXTINF:-1 group-title="未分组",新疆卫视
+http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 group-title="未分组",浙江卫视HD
+http://198.204.228.26/live/zjwshd.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视文化精品
+http://198.204.228.26/live/ysjp.m3u8
+#EXTINF:-1 group-title="未分组",天津卫视HD
+http://198.204.228.26/live/tjwshd.m3u8
+#EXTINF:-1 group-title="未分组",广东新闻
+http://198.204.228.26/live/gdxw.m3u8
+#EXTINF:-1 group-title="未分组",广东珠江
+http://198.204.228.26/live/gdzj.m3u8
+#EXTINF:-1 group-title="未分组",广东少儿
+http://198.204.228.26/live/gdtvs5.m3u8
+#EXTINF:-1 group-title="未分组",广西影视
+http://198.204.228.26/live/gxys.m3u8
+#EXTINF:-1 group-title="未分组",广东民生
+http://198.204.228.26/live/gdgg.m3u8
+#EXTINF:-1 group-title="未分组",广西综艺旅游
+http://198.204.228.26/live/gxzy.m3u8
+#EXTINF:-1 group-title="未分组",广西新闻
+http://198.204.228.26/live/gxxw.m3u8
+#EXTINF:-1 group-title="未分组",广西都市
+http://198.204.228.26/live/gxds.m3u8
+#EXTINF:-1 group-title="未分组",湖南教育
+http://198.204.228.26/live/hnjy.m3u8
+#EXTINF:-1 group-title="未分组",湖南娱乐
+http://198.204.228.26/live/hnyl.m3u8
+#EXTINF:-1 group-title="未分组",江西新闻频道
+http://198.204.228.26/live/jxtv7.m3u8
+#EXTINF:-1 group-title="未分组",成龙电影
+http://198.204.228.26/live/lbcl.m3u8
+#EXTINF:-1 group-title="未分组",广西国际
+http://198.204.228.26/live/gxgj.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-1综合
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 group-title="未分组",林正英影院
+http://198.204.228.26/live/lblzy.m3u8
+#EXTINF:-1 group-title="未分组",周星驰电影
+http://198.204.228.26/live/lbzxc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-2财经
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-6电影
+http://173.208.212.130:8181/720p/cctv6.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8电视剧
+http://173.208.212.130:8181/720p/cctv8.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-3综艺
+http://173.208.212.130:8181/720p/cctv3.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4中文国际
+http://173.208.212.130:8181/720p/cctv4.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-14少儿
+http://173.208.212.130:8181/720p/cctv14.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-15音乐
+http://173.208.212.130:8181/720p/cctv15.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-16奥林匹克
+http://173.208.212.130:8181/720p/cctv16.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-第一剧场
+http://173.208.212.130:8181/720p/dyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云剧场
+http://173.208.212.130:8181/720p/fyjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-怀旧剧场
+http://173.208.212.130:8181/720p/hjjc.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-兵器科技
+http://173.208.212.130:8181/720p/gfjs.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-卫生健康
+http://173.208.212.130:8181/720p/wsjk.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视文化精品
+http://173.208.212.130:8181/720p/ysjp.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-世界地理
+http://173.208.212.130:8181/720p/sjdl.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-1综合
+http://173.208.212.130:8181/1080p/cctv1.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-2财经
+http://173.208.212.130:8181/1080p/cctv2.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云音乐
+http://173.208.212.130:8181/720p/fyyy.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-央视台球
+http://173.208.212.130:8181/720p/ystq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-风云足球
+http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-高尔夫网球
+http://173.208.212.130:8181/720p/gefwq.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-6电影
+http://173.208.212.130:8181/1080p/cctv6.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-3综艺
+http://173.208.212.130:8181/1080p/cctv3.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-8电视剧
+http://173.208.212.130:8181/1080p/cctv8.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-4中文国际
+http://173.208.212.130:8181/1080p/cctv4.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-14少儿
+http://173.208.212.130:8181/1080p/cctv14.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-15音乐
+http://173.208.212.130:8181/1080p/cctv15.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-16奥林匹克
+http://173.208.212.130:8181/1080p/cctv16.m3u8
+#EXTINF:-1 group-title="未分组",CCTV-17农业农村
+http://173.208.212.130:8181/1080p/cctv17.m3u8
+#EXTINF:-1 group-title="未分组",湖南卫视
+http://173.208.212.130:8181/720p/hnws.m3u8
+#EXTINF:-1 group-title="未分组",湖南卫视
+http://173.208.212.130:8181/1080p/hnws.m3u8
+#EXTINF:-1 group-title="未分组",天津卫视
+http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 group-title="未分组",安徽卫视
+http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 group-title="未分组",北京卫视
+http://173.208.212.130:8181/720p/bjws.m3u8
+#EXTINF:-1 group-title="未分组",广东卫视
+http://173.208.212.130:8181/720p/gdws.m3u8
+#EXTINF:-1 group-title="未分组",深圳卫视
+http://173.208.212.130:8181/720p/szws.m3u8
+#EXTINF:-1 group-title="未分组",山东卫视
+http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 group-title="未分组",江苏卫视
+http://173.208.212.130:8181/720p/jsws.m3u8
+#EXTINF:-1 group-title="未分组",江苏卫视
+http://173.208.212.130:8181/1080p/jsws.m3u8
+#EXTINF:-1 group-title="未分组",浙江卫视
+http://173.208.212.130:8181/720p/zjws.m3u8
+#EXTINF:-1 group-title="央视",CCTV卫生健康
+http://192.151.150.154/live/wsjk.m3u8
+#EXTINF:-1 group-title="央视",CCTV4K超高清
+http://192.151.150.154/live/cctv4k.m3u8
+#EXTINF:-1 group-title="央视",CCTV8K超高清
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 group-title="央视",CCTV兵器科技
+http://192.151.150.154/live/gfjs.m3u8
+#EXTINF:-1 group-title="央视",CCTV央视台球
+http://192.151.150.154/live/ystq.m3u8
+#EXTINF:-1 group-title="央视",CCTV央视文体精品
+http://192.151.150.154/live/ysjp.m3u8
+#EXTINF:-1 group-title="央视",CCTV女性时尚
+http://192.151.150.154/live/nxss.m3u8
+#EXTINF:-1 group-title="央视",CCTV怀旧剧场
+http://192.151.150.154/live/hjjc.m3u8
+#EXTINF:-1 group-title="央视IPV4",CGTN纪录
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="央视",CCTV电视指南
+http://192.151.150.154/live/dszn.m3u8
+#EXTINF:-1 group-title="央视IPV4",CGTN西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="央视",CCTV风云剧场
+http://192.151.150.154/live/fyjc.m3u8
+#EXTINF:-1 group-title="4K8K频道",苏州4K
+https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+#EXTINF:-1 group-title="央视",CCTV风云音乐
+http://192.151.150.154/live/fyyy.m3u8
+#EXTINF:-1 group-title="央视",CCTV风云足球
+http://192.151.150.154/live/fyzq.m3u8
+#EXTINF:-1 group-title="央视",CCTV高尔夫网球
+http://192.151.150.154/live/gefwq.m3u8
+#EXTINF:-1 group-title="央视IPV4",CGTN阿语
+https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="4K8K频道",河北4K
+https://event.pull.hebtv.com:443/live/live101.m3u8
+#EXTINF:-1 group-title="历年春晚",春晚2025
+https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
+#EXTINF:-1 group-title="历年春晚",春晚2024
+https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+#EXTINF:-1 group-title="电影01",异形浩劫1971上（美国恐怖片）
+https://v.cdnlz19.com/20240528/35191_ef12556d/index.m3u8
+#EXTINF:-1 group-title="电影01",怖片）
+https://v.cdnlz19.com/20240528/35192_1f067136/index.m3u8
+#EXTINF:-1 group-title="电影01",蛊1981【粤语】（台湾恐怖片）
+https://v.cdnlz19.com/20240528/35189_a1c0439d/index.m3u8
+#EXTINF:-1 group-title="电影01",笔仙怪谈（大陆恐怖片）
+https://v.cdnlz19.com/20240528/34940_5071aa1f/index.m3u8
+#EXTINF:-1 group-title="电影01",笔仙大战贞子2（大陆恐怖片）
+https://v.cdnlz19.com/20240528/34941_6e16bb95/index.m3u8
+#EXTINF:-1 group-title="电影01",致命塔罗（美国恐怖片）
+https://v.cdnlz21.com/20240528/357_2e53f66a/index.m3u8
+#EXTINF:-1 group-title="未分组",世界地理
+https://epg.pw/stream/a21d3b2c0fb8bedc944540de165684096fba12a38f2320b2432ff9db7a01dd03.m3u8
+#EXTINF:-1 group-title="电影01",极度残暴（美国恐怖片）
+https://v.cdnlz3.com/20240529/23436_c106fbe1/index.m3u8
+#EXTINF:-1 group-title="电影01",凶兆前传（美国恐怖片）
+https://v.cdnlz3.com/20240528/23390_7dbed11b/index.m3u8
+#EXTINF:-1 group-title="电影01",闹鬼领域2023（印度尼西亚恐怖片）
+https://v.cdnlz3.com/20240528/23400_c6852ea4/index.m3u8
+#EXTINF:-1 group-title="电影01",地狱少女2019（日本恐怖片）
+https://v.cdnlz3.com/20240525/23239_204a8836/index.m3u8
+#EXTINF:-1 group-title="电影01",匹配（日本恐怖片）
+https://v.cdnlz12.com/20240521/14542_ba0af384/index.m3u8
+#EXTINF:-1 group-title="电影01",夜童（西班牙恐怖片）
+https://v.cdnlz19.com/20240507/32787_203de46d/index.m3u8
+#EXTINF:-1 group-title="电影01",梅根失踪（美国恐怖片）
+https://v.cdnlz21.com/20240509/325_4b10c224/index.m3u8
+#EXTINF:-1 group-title="电影01",斧头狂魔2015（美国恐怖片）
+https://v.cdnlz19.com/20240506/32780_3784afa8/index.m3u8
+#EXTINF:-1 group-title="电影01",屋中异蛛（美国恐怖片）
+https://v.cdnlz12.com/20240515/14297_52039972/index.m3u8
+#EXTINF:-1 group-title="电影01",撒旦来临（印度恐怖片）
+https://v.cdnlz12.com/20240516/14314_34cd6b67/index.m3u8
+#EXTINF:-1 group-title="电影01",食人神之山（意大利恐怖片）
+https://v.cdnlz19.com/20240428/31851_65235a03/index.m3u8
+#EXTINF:-1 group-title="电影01",通灵阿初～颤动岩～（日本恐怖片）
+https://v.cdnlz12.com/20240515/14296_48b66148/index.m3u8
+#EXTINF:-1 group-title="电影01",喧嚣（法国恐怖片）
+https://v.cdnlz12.com/20240514/14228_71c2a0c0/index.m3u8
+#EXTINF:-1 group-title="电影01",噬血芭蕾（美国恐怖片）
+https://v.cdnlz12.com/20240507/13862_9328135b/index.m3u8
+#EXTINF:-1 group-title="电影01",钟声2024（日本恐怖片）
+https://v.cdnlz12.com/20240507/13848_02d5cbfe/index.m3u8
+#EXTINF:-1 group-title="电影01",死亡玛丽（加拿大恐怖片）
+https://v.cdnlz19.com/20240426/31200_bedc9644/index.m3u8
+#EXTINF:-1 group-title="电影01",艾米利亚的孩子（葡萄牙恐怖片）
+https://v.cdnlz2.com/20240502/30893_27cee259/index.m3u8
+#EXTINF:-1 group-title="电影01",阴阳界1974【国语】（香港恐怖片）
+https://v.cdnlz19.com/20240423/30922_846a2982/index.m3u8
+#EXTINF:-1 group-title="电影01",世外桃源（爱尔兰 / 美国 / 加拿大恐怖片）
+https://v.cdnlz2.com/20240502/30892_3b743c28/index.m3u8
+#EXTINF:-1 group-title="电影01",恶魔惩罚者（美国恐怖片）
+https://v.cdnlz2.com/20240429/30711_2f9078f3/index.m3u8
+#EXTINF:-1 group-title="电影01",地狱折磨（印度尼西亚恐怖片）
+https://v.cdnlz2.com/20240428/30701_c2ec59c9/index.m3u8
+#EXTINF:-1 group-title="电影01",再会亡灵（恐怖片）
+https://v.cdnlz12.com/20240512/14119_2190e477/index.m3u8
+#EXTINF:-1 group-title="电影01",丧尸李志2（大陆恐怖片）
+https://v.cdnlz19.com/20240417/27788_8a8753f5/index.m3u8
+#EXTINF:-1 group-title="电影01",丧尸李志（大陆恐怖片）
+https://v.cdnlz19.com/20240417/27787_d58690e4/index.m3u8
+#EXTINF:-1 group-title="电影01",僵尸古刹（大陆恐怖片）
+https://v.cdnlz2.com/20240428/30658_626f53c9/index.m3u8
+#EXTINF:-1 group-title="电影01",尸咒（韩国恐怖片）
+https://v.cdnlz2.com/20240428/30655_860bb8eb/index.m3u8
+#EXTINF:-1 group-title="电影01",三头魔王（台湾恐怖片）
+https://v.cdnlz19.com/20240410/26921_3ff3d22b/index.m3u8
+#EXTINF:-1 group-title="电影01",鬼肢解（泰国恐怖片）
+https://v.cdnlz2.com/20240423/30415_846a8632/index.m3u8
+#EXTINF:-1 group-title="电影01",害虫2023（法国恐怖片）
+https://v.cdnlz2.com/20240426/30620_2a2f011f/index.m3u8
+#EXTINF:-1 group-title="电影01",寒山尸变（台湾恐怖片）
+https://v.cdnlz20.com/20240422/4416_4631175e/index.m3u8
+#EXTINF:-1 group-title="电影01",猛鬼入侵黑社会【国语】（香港恐怖片）
+https://v.cdnlz19.com/20240410/26916_a792b2eb/index.m3u8
+#EXTINF:-1 group-title="电影01",破墓（韩国恐怖片）
+https://v.cdnlz2.com/20240422/30332_39611724/index.m3u8
+#EXTINF:-1 group-title="电影01",化身邪魔（美国恐怖片）
+https://v.cdnlz2.com/20240418/30095_b8d37863/index.m3u8
+#EXTINF:-1 group-title="电影01",唱歌的六个女人（日本恐怖片）
+https://v.cdnlz2.com/20240419/30230_a04f8690/index.m3u8
+#EXTINF:-1 group-title="电影01",无瑕修女（意大利 / 美国恐怖片）
+https://v.cdnlz2.com/20240416/30004_4c6d717b/index.m3u8
+#EXTINF:-1 group-title="电影01",黑暗深处2023（法国恐怖片）
+https://v.cdnlz12.com/20240415/13707_b498d986/index.m3u8
+#EXTINF:-1 group-title="电影01",家庭教育（意大利 / 英国恐怖片）
+https://v.cdnlz12.com/20240415/13705_7f55710c/index.m3u8
+#EXTINF:-1 group-title="电影01",忘忧草（大陆恐怖片）
+https://v.cdnlz19.com/20240326/23653_c4e0e579/index.m3u8
+#EXTINF:-1 group-title="电影01",度假村兼职（日本恐怖片）
+https://v.cdnlz12.com/20240410/13682_a31c52e2/index.m3u8
+#EXTINF:-1 group-title="电影01",鬼滴语（泰国恐怖片）
+https://v.cdnlz2.com/20240410/29719_3611db5e/index.m3u8
+#EXTINF:-1 group-title="电影01",纸袋头2023（美国恐怖片）
+https://v.cdnlz12.com/20240406/13667_72889925/index.m3u8
+#EXTINF:-1 group-title="电影01",死神的十字路口（泰国恐怖片）
+https://v.cdnlz2.com/20240402/29312_fa61c5df/index.m3u8
+#EXTINF:-1 group-title="电影01",鬼斧逐个捉（美国恐怖片）
+https://v.cdnlz2.com/20240405/29429_02a8798b/index.m3u8
+#EXTINF:-1 group-title="电影01",脱离2022（挪威恐怖片）
+https://v.cdnlz12.com/20240328/13563_97a3a389/index.m3u8
+#EXTINF:-1 group-title="电影01",双盲（爱尔兰恐怖片）
+https://v.cdnlz12.com/20240330/13586_190a9aa4/index.m3u8
+#EXTINF:-1 group-title="电影01",狂野嘻哈梦（波兰恐怖片）
+https://v.cdnlz7.com/20240310/16273_ebcf1240/index.m3u8
+#EXTINF:-1 group-title="电影01",残虐你，娱乐我（美国恐怖片）
+https://v.cdnlz19.com/20240313/21166_f60502f5/index.m3u8
+#EXTINF:-1 group-title="电影01",假想友（美国恐怖片）
+https://v.cdnlz12.com/20240328/13559_0bad5aff/index.m3u8
+#EXTINF:-1 group-title="电影01",画魔人（大陆恐怖片）
+https://v.cdnlz12.com/20240326/13459_de7df0ad/index.m3u8
+#EXTINF:-1 group-title="电影01",极道恐怖大剧场（日本恐怖片）
+https://v.cdnlz19.com/20240310/20607_15a73bf4/index.m3u8
+#EXTINF:-1 group-title="电影01",菲律宾恐怖故事16（菲律宾恐怖片）
+https://v.cdnlz12.com/20240324/13366_13065a09/index.m3u8
+#EXTINF:-1 group-title="电影01",噩梦1981（美国恐怖片）
+https://v.cdnlz12.com/20240320/13211_57381250/index.m3u8
+#EXTINF:-1 group-title="电影01",食鬼师（越南恐怖片）
+https://v.cdnlz12.com/20240320/13163_2fae3fa4/index.m3u8
+#EXTINF:-1 group-title="电影01",催泪剂（美国恐怖片）
+https://v.cdnlz12.com/20240319/13148_96d7665e/index.m3u8
+#EXTINF:-1 group-title="电影01",东瀛鬼咒（日本恐怖片）
+https://v.cdnlz19.com/20240309/20259_3163a28c/index.m3u8
+#EXTINF:-1 group-title="电影01",打鬼救夫（台湾恐怖片）
+https://v.cdnlz19.com/20240308/20258_86c1a1a6/index.m3u8
+#EXTINF:-1 group-title="电影01",定格恶魔（英国恐怖片）
+https://v.cdnlz12.com/20240318/13075_254d026a/index.m3u8
+#EXTINF:-1 group-title="电影01",西金（印度尼西亚恐怖片）
+https://v.cdnlz12.com/20240317/13069_e338a197/index.m3u8
+#EXTINF:-1 group-title="电影01",狂蟒之灾2024（大陆恐怖片）
+https://v.cdnlz7.com/20240302/16256_56cd73b9/index.m3u8
+#EXTINF:-1 group-title="电影01",寻找蛙人（美国恐怖片）
+https://v.cdnlz12.com/20240312/12766_21a2be38/index.m3u8
+#EXTINF:-1 group-title="电影01",暴怒的格蕾丝（菲律宾 / 英国恐怖片）
+https://v.cdnlz12.com/20240313/12831_50182408/index.m3u8
+#EXTINF:-1 group-title="电影01",源起黑暗（英国恐怖片）
+https://v.cdnlz12.com/20240310/12680_575c6344/index.m3u8
+#EXTINF:-1 group-title="电影01",惊魂记1989【国语】（香港恐怖片）
+https://v.cdnlz19.com/20240223/18132_e221e7cf/index.m3u8
+#EXTINF:-1 group-title="电影01",送葬人（泰国恐怖片）
+https://v.cdnlz19.com/20240224/18572_33d09f4e/index.m3u8
+#EXTINF:-1 group-title="电影01",猎战（美国恐怖片）
+https://v.cdnlz12.com/20240306/12456_ed25978a/index.m3u8
+#EXTINF:-1 group-title="电影01",黄金骷髅侠摩天楼的怪人（日本恐怖片）
+https://v.cdnlz12.com/20240306/12445_668845b9/index.m3u8
+#EXTINF:-1 group-title="电影01",聊斋志异之瞳仁语（大陆恐怖片）
+https://v.cdnlz12.com/20240305/12422_363d686c/index.m3u8
+#EXTINF:-1 group-title="电影01",冻肉（英国恐怖片）
+https://v.cdnlz12.com/20240305/12408_3e56c8d0/index.m3u8
+#EXTINF:-1 group-title="电影01",七月返归【粤语】（香港恐怖片）
+https://v.cdnlz12.com/20240301/12190_378dfa58/index.m3u8
+#EXTINF:-1 group-title="电影01",信不信由你（加拿大恐怖片）
+https://v1.cdnlz1.com/20221017/17459_6b0a6fea/index.m3u8
+#EXTINF:-1 group-title="电影01",蜘蛛迷宫（意大利恐怖片）
+https://v.cdnlz12.com/20240227/11939_8fb9ae3c/index.m3u8
+#EXTINF:-1 group-title="电影01",惊魂记1989【粤语】（香港恐怖片）
+https://vip.lzcdn2.com/20220406/2266_34992fc5/index.m3u8
+#EXTINF:-1 group-title="电影01",趣味游戏美国版（美国恐怖片）
+https://v.cdnlz12.com/20240222/11732_a4eb2b7f/index.m3u8
+#EXTINF:-1 group-title="电影01",鬼邮轮：玛丽皇后号（美国恐怖片）
+https://v.cdnlz3.com/20240213/22994_77c1acfe/index.m3u8
+#EXTINF:-1 group-title="电影01",邪物萌动（美国恐怖片）
+https://v.cdnlz12.com/20240216/11576_c90ea09a/index.m3u8
+#EXTINF:-1 group-title="电影01",女鬼桥2：怨鬼楼（台湾恐怖片）
+https://v.cdnlz12.com/20240216/11575_bbce8dc8/index.m3u8
+#EXTINF:-1 group-title="电影01",怪客逞凶（美国恐怖片）
+https://v.cdnlz12.com/20240215/11574_0dd046a9/index.m3u8
+#EXTINF:-1 group-title="电影01",三十极夜（美国恐怖片）
+https://v.cdnlz12.com/20240213/11554_ae977c58/index.m3u8
+#EXTINF:-1 group-title="电影01",鬼讯号2：灵异透视（美国恐怖片）
+https://v.cdnlz2.com/20240210/28828_98da7beb/index.m3u8
+#EXTINF:-1 group-title="电影01",荒漠恶种（美国恐怖片）
+https://v.cdnlz2.com/20240210/28822_af6fb2a2/index.m3u8
+#EXTINF:-1 group-title="电影01",化劫（台湾恐怖片）
+https://v.cdnlz2.com/20240207/28791_0f4fdb7c/index.m3u8
+#EXTINF:-1 group-title="电影01",重返猛鬼屋（美国恐怖片）
+https://v.cdnlz2.com/20240207/28790_d049c5d2/index.m3u8
+#EXTINF:-1 group-title="电影01",血之魔术师2007（美国恐怖片）
+https://v.cdnlz12.com/20240204/11358_be83aefd/index.m3u8
+#EXTINF:-1 group-title="电影01",夜班2019（菲律宾恐怖片）
+https://v.cdnlz2.com/20240206/28764_609e3edd/index.m3u8
+#EXTINF:-1 group-title="电影01",双子酒廊（美国恐怖片）
+https://v.cdnlz3.com/20240129/22945_36b2f68b/index.m3u8
+#EXTINF:-1 group-title="电影01",千鹤先生（大陆恐怖片）
+https://v.cdnlz12.com/20240125/11104_24ac3055/index.m3u8
+#EXTINF:-1 group-title="电影01",杀人偶（加拿大恐怖片）
+https://v.cdnlz12.com/20240201/11223_3f8af5b6/index.m3u8
+#EXTINF:-1 group-title="电影01",长白山猎人传说（大陆恐怖片）
+https://v.cdnlz12.com/20240131/11212_b6128b87/index.m3u8
+#EXTINF:-1 group-title="电影02",鬼魂传奇（美国恐怖片）
+https://v.cdnlz12.com/20240130/11206_33fbb5f3/index.m3u8
+#EXTINF:-1 group-title="电影02",日出的怪物（美国恐怖片）
+https://v.cdnlz2.com/20240130/28443_a2c025b0/index.m3u8
+#EXTINF:-1 group-title="电影02",死亡信件（泰国恐怖片）
+https://v.cdnlz3.com/20240129/22960_bec914a1/index.m3u8
+#EXTINF:-1 group-title="电影02",捕兽器（德国恐怖片）
+https://v.cdnlz12.com/20240130/11200_0dacdb29/index.m3u8
+#EXTINF:-1 group-title="电影02",人头蛊（泰国恐怖片）
+https://v.cdnlz12.com/20240129/11191_2d11fdc2/index.m3u8
+#EXTINF:-1 group-title="电影02",这个男人来自地狱（美国恐怖片）
+https://v.cdnlz3.com/20240129/22942_eeb8ca05/index.m3u8
+#EXTINF:-1 group-title="电影02",车库惊魂（加拿大恐怖片）
+https://v.cdnlz2.com/20240127/28362_41d9de02/index.m3u8
+#EXTINF:-1 group-title="电影02",虎纹少女（马来西亚恐怖片）
+https://v.cdnlz2.com/20240127/28361_e71d9616/index.m3u8
+#EXTINF:-1 group-title="电影02",恶魔之椅（英国恐怖片）
+https://v.cdnlz2.com/20240127/28327_716015ee/index.m3u8
+#EXTINF:-1 group-title="电影02",地狱公路（美国恐怖片）
+https://v.cdnlz2.com/20240126/28280_ac1cde37/index.m3u8
+#EXTINF:-1 group-title="电影02",消失的收藏家（大陆恐怖片）
+https://v.cdnlz12.com/20240125/11098_5a711361/index.m3u8
+#EXTINF:-1 group-title="电影02",暗泳（美国恐怖片）
+https://v.cdnlz2.com/20240125/28258_82bdcf8c/index.m3u8
+#EXTINF:-1 group-title="电影02",秋灯夜雨（台湾恐怖片）
+https://v.cdnlz17.com/20240123/99675_cbfbf65f/index.m3u8
+#EXTINF:-1 group-title="电影02",南海岛血书（台湾恐怖片）
+https://v.cdnlz17.com/20240122/99453_c8d8d160/index.m3u8
+#EXTINF:-1 group-title="电影02",恶灵空间2（美国恐怖片）
+https://v.cdnlz3.com/20240123/22900_e51a2675/index.m3u8
+#EXTINF:-1 group-title="电影02",万圣节群魔（美国恐怖片）
+https://v.cdnlz3.com/20240123/22899_44c38ddb/index.m3u8
+#EXTINF:-1 group-title="电影02",禁入直播（美国恐怖片）
+https://v.cdnlz3.com/20240121/22879_801ef104/index.m3u8
+#EXTINF:-1 group-title="电影02",狮口惊魂（南非恐怖片）
+https://v.cdnlz3.com/20240122/22891_8558c051/index.m3u8
+#EXTINF:-1 group-title="电影02",午夜场2024（大陆恐怖片）
+https://v.cdnlz3.com/20240121/22881_bd9ef284/index.m3u8
+#EXTINF:-1 group-title="电影02",纹身师2007（新西兰 / 新加坡恐怖片）
+https://v.cdnlz3.com/20240120/22855_3e70b0ac/index.m3u8
+#EXTINF:-1 group-title="电影02",异国阴宅（英国恐怖片）
+https://v.cdnlz3.com/20240119/22847_5ba349bc/index.m3u8
+#EXTINF:-1 group-title="电影02",诡奇村庄（突尼斯恐怖片）
+https://v.cdnlz3.com/20240119/22849_68947a80/index.m3u8
+#EXTINF:-1 group-title="电影02",寄人皮下（美国恐怖片）
+https://v.cdnlz3.com/20240119/22840_8b104d26/index.m3u8
+#EXTINF:-1 group-title="电影02",熄灭的日光（泰国恐怖片）
+https://v.cdnlz11.com/20240119/19408_41a0c6b6/index.m3u8
+#EXTINF:-1 group-title="电影02",阴风鬼影（美国恐怖片）
+https://v.cdnlz3.com/20240118/22833_c9ed77d2/index.m3u8
+#EXTINF:-1 group-title="电影02",劈头士（美国恐怖片）
+https://v.cdnlz3.com/20240117/22815_bff5f290/index.m3u8
+#EXTINF:-1 group-title="电影02",死神蘑菇（爱尔兰 / 丹麦 / 英国恐怖片）
+https://v.cdnlz3.com/20240118/22827_f5cbd802/index.m3u8
+#EXTINF:-1 group-title="电影02",磨到死（澳大利亚恐怖片）
+https://v.cdnlz3.com/20240117/22817_699a7f46/index.m3u8
+#EXTINF:-1 group-title="电影02",迷夜惨遇（英国恐怖片）
+https://v.cdnlz3.com/20240117/22814_495919af/index.m3u8
+#EXTINF:-1 group-title="电影02",前哨2008（英国恐怖片）
+https://v.cdnlz3.com/20240117/22813_16887e36/index.m3u8
+#EXTINF:-1 group-title="电影02",风暴来临2007（澳大利亚恐怖片）
+https://v.cdnlz3.com/20240116/22797_f3c8dee3/index.m3u8
+#EXTINF:-1 group-title="电影02",伐头岭（美国恐怖片）
+https://v.cdnlz3.com/20240116/22796_791fcef2/index.m3u8
+#EXTINF:-1 group-title="电影02",死亡仓库（美国恐怖片）
+https://v.cdnlz3.com/20240115/22788_dc6f26f5/index.m3u8
+#EXTINF:-1 group-title="电影02",死亡仓库2（美国恐怖片）
+https://v.cdnlz3.com/20240115/22789_6e253050/index.m3u8
+#EXTINF:-1 group-title="电影02",暗夜浮魅（阿根廷恐怖片）
+https://v.cdnlz12.com/20240112/11001_a1d094d6/index.m3u8
+#EXTINF:-1 group-title="电影02",叠积（丹麦恐怖片）
+https://v.cdnlz12.com/20240112/10999_71de7209/index.m3u8
+#EXTINF:-1 group-title="电影02",黑暗自然（加拿大恐怖片）
+https://v.cdnlz12.com/20240112/10997_cc0129a8/index.m3u8
+#EXTINF:-1 group-title="电影02",驱魔（美国恐怖片）
+https://v.cdnlz3.com/20240113/22755_febe0f25/index.m3u8
+#EXTINF:-1 group-title="电影02",黑暗法师：红之章（日本恐怖片）
+https://v.cdnlz17.com/20240111/90120_ac04b5af/index.m3u8
+#EXTINF:-1 group-title="电影02",致命学分（美国恐怖片）
+https://v.cdnlz12.com/20240112/10993_21e2e18b/index.m3u8
+#EXTINF:-1 group-title="电影02",养杀人鬼的女人（日本恐怖片）
+https://vip.lz-cdn3.com/20220730/10323_67ab421e/index.m3u8
+#EXTINF:-1 group-title="电影02",搭便车2023（日本恐怖片）
+https://v.cdnlz3.com/20240112/22747_034d3c03/index.m3u8
+#EXTINF:-1 group-title="电影02",乘客2023（美国恐怖片）
+https://v.cdnlz3.com/20240109/22701_947c4f9c/index.m3u8
+#EXTINF:-1 group-title="电影02",菲利波鬼屋（菲律宾恐怖片）
+https://v.cdnlz3.com/20240110/22711_de741b21/index.m3u8
+#EXTINF:-1 group-title="电影02",完全陌生人（西班牙恐怖片）
+https://v.cdnlz3.com/20240109/22695_5ccad811/index.m3u8
+#EXTINF:-1 group-title="电影02",海考克医生的骇人秘密（意大利恐怖片）
+https://v.cdnlz2.com/20240107/27909_a87488f8/index.m3u8
+#EXTINF:-1 group-title="电影02",恶血（英国恐怖片）
+https://v.cdnlz4.com/20240102/26518_d12a0540/index.m3u8
+#EXTINF:-1 group-title="电影02",狼孩2022（卢森堡恐怖片）
+https://v.cdnlz4.com/20240102/26513_b1985bd5/index.m3u8
+#EXTINF:-1 group-title="电影02",变脸效应（美国恐怖片）
+https://v.cdnlz4.com/20240102/26517_c672f13f/index.m3u8
+#EXTINF:-1 group-title="电影02",美国怪谈（英国恐怖片）
+https://v.cdnlz3.com/20240107/22662_0fe2f74f/index.m3u8
+#EXTINF:-1 group-title="电影02",九人禁闭室（英国恐怖片）
+https://v.cdnlz3.com/20240107/22660_0b8947ab/index.m3u8
+#EXTINF:-1 group-title="电影02",审判恶魔（英国恐怖片）
+https://v.cdnlz3.com/20240107/22658_064aef20/index.m3u8
+#EXTINF:-1 group-title="电影02",绞肉机复活人（美国恐怖片）
+https://v.cdnlz3.com/20240106/22645_d3b09799/index.m3u8
+#EXTINF:-1 group-title="电影02",冲击奥拉玛（美国恐怖片）
+https://v.cdnlz3.com/20240106/22642_0844dceb/index.m3u8
+#EXTINF:-1 group-title="电影02",杀人命盘DVD（美国恐怖片）
+https://v.cdnlz3.com/20240105/22624_bf2cb942/index.m3u8
+#EXTINF:-1 group-title="电影02",黑色直播（韩国恐怖片）
+https://v.cdnlz4.com/20240102/26505_d9527b6f/index.m3u8
+#EXTINF:-1 group-title="电影02",梵蒂冈录像带（美国恐怖片）
+https://v.cdnlz3.com/20240103/22597_c293e01f/index.m3u8
+#EXTINF:-1 group-title="电影02",鬼噤声（印度尼西亚恐怖片）
+https://v.cdnlz4.com/20240102/26504_c24c4a9a/index.m3u8
+#EXTINF:-1 group-title="电影02",不死传说（美国恐怖片）
+https://v.cdnlz3.com/20240103/22591_48d9283c/index.m3u8
+#EXTINF:-1 group-title="电影02",灰姑娘2006（韩国恐怖片）
+https://v.cdnlz3.com/20240101/22559_adbb8f93/index.m3u8
+#EXTINF:-1 group-title="电影02",诡摇铃（大陆恐怖片）
+https://v.cdnlz3.com/20231231/22553_dc7b89eb/index.m3u8
+#EXTINF:-1 group-title="电影02",恶灵空间（德国 / 新西兰 / 美国恐怖片）
+https://v.cdnlz3.com/20231230/22532_04e84c3a/index.m3u8
+#EXTINF:-1 group-title="电影02",深居其中（美国恐怖片）
+https://v.cdnlz3.com/20231230/22529_68155bef/index.m3u8
+#EXTINF:-1 group-title="电影02",失踪者之夜（美国恐怖片）
+https://v.cdnlz11.com/20231226/18898_e1a38c99/index.m3u8
+#EXTINF:-1 group-title="电影02",噩梦交响曲（意大利恐怖片）
+https://v.cdnlz3.com/20231226/22478_a0b46fe1/index.m3u8
+#EXTINF:-1 group-title="电影02",炼狱1981（美国恐怖片）
+https://v.cdnlz11.com/20231224/18827_35c768e3/index.m3u8
+#EXTINF:-1 group-title="电影02",止水之下（西班牙恐怖片）
+https://v.cdnlz11.com/20231223/18808_4ae22537/index.m3u8
+#EXTINF:-1 group-title="电影02",雾2005（日本恐怖片）
+https://v.cdnlz11.com/20231224/18833_55879fac/index.m3u8
+#EXTINF:-1 group-title="电影02",血色蝗灾（法国恐怖片）
+https://v.cdnlz11.com/20231225/18846_21115b84/index.m3u8
+#EXTINF:-1 group-title="电影02",恶邻来敲门（美国恐怖片）
+https://v.cdnlz4.com/20231220/26246_cec1bf55/index.m3u8
+#EXTINF:-1 group-title="电影02",恶魔2015（美国恐怖片）
+https://v.cdnlz11.com/20231222/18797_62de8cd1/index.m3u8
+#EXTINF:-1 group-title="电影02",校园网红惊魂记（比利时恐怖片）
+https://v.cdnlz4.com/20231220/26240_0331c15c/index.m3u8
+#EXTINF:-1 group-title="电影02",阿米蒂维尔谋杀案（美国恐怖片）
+https://v.cdnlz11.com/20231221/18777_b335cc48/index.m3u8
+#EXTINF:-1 group-title="电影02",感恩节2023（美国恐怖片）
+https://v.cdnlz11.com/20231219/18760_8915ea0b/index.m3u8
+#EXTINF:-1 group-title="电影02",净化之时2019(美国恐怖片)
+https://v.cdnlz11.com/20231219/18759_1fb10f31/index.m3u8
+#EXTINF:-1 group-title="电影02",驱神(墨西哥 / 委内瑞拉 / 美国恐怖片)
+https://v.cdnlz11.com/20231219/18756_2aa27649/index.m3u8
+#EXTINF:-1 group-title="电影02",暗流2：末日天使(法国恐怖片)
+https://v.cdnlz11.com/20231219/18753_f4b069d4/index.m3u8
+#EXTINF:-1 group-title="电影02",尸舞(台湾恐怖片)
+https://v.cdnlz4.com/20231213/26223_9b3eac81/index.m3u8
+#EXTINF:-1 group-title="电影02",犬牙交错(西班牙恐怖片)
+https://v.cdnlz4.com/20231217/26231_b283a418/index.m3u8
+#EXTINF:-1 group-title="电影02",粽邪3：鬼门开(台湾恐怖片)
+https://v.cdnlz11.com/20231218/18749_b54f4ba0/index.m3u8
+#EXTINF:-1 group-title="电影02",黑色的房间(美国恐怖片)
+https://v.cdnlz11.com/20231219/18754_0550e892/index.m3u8
+#EXTINF:-1 group-title="电影02",同步2019(美国恐怖片)
+https://v.cdnlz11.com/20231217/18735_3be3b51b/index.m3u8
+#EXTINF:-1 group-title="电影02",最佳房东(美国恐怖片)
+https://v.cdnlz11.com/20231217/18729_36dc833e/index.m3u8
+#EXTINF:-1 group-title="电影02",看不见的他们(大陆恐怖片)
+https://v.cdnlz11.com/20231216/18726_f4ddb8dd/index.m3u8
+#EXTINF:-1 group-title="电影02",守夜人2019(美国恐怖片)
+https://v.cdnlz11.com/20231216/18720_db486b93/index.m3u8
+#EXTINF:-1 group-title="电影02",幽闭空间2004(泰国恐怖片)
+https://v.cdnlz11.com/20231216/18721_3751052a/index.m3u8
+#EXTINF:-1 group-title="电影02",我最好的朋友死了(美国恐怖片)
+https://v.cdnlz4.com/20231213/26216_b45a6fd2/index.m3u8
+#EXTINF:-1 group-title="电影02",丝黛芬妮(美国恐怖片)
+https://v.cdnlz11.com/20231215/18695_b33939bf/index.m3u8
+#EXTINF:-1 group-title="电影02",大家的歌(日本恐怖片)
+https://v.cdnlz11.com/20231212/18663_6ecf7f66/index.m3u8
+#EXTINF:-1 group-title="电影02",驱魔人前传(美国恐怖片)
+https://v.cdnlz11.com/20231211/18642_db3c9879/index.m3u8
+#EXTINF:-1 group-title="电影02",网络杀人案(意大利恐怖片)
+https://v.cdnlz11.com/20231211/18652_0c2841c1/index.m3u8
+#EXTINF:-1 group-title="电影02",被禁止的游戏2023(日本恐怖片)
+https://v.cdnlz11.com/20231211/18646_a3981433/index.m3u8
+#EXTINF:-1 group-title="电影02",幽灵马车1921(瑞典恐怖片)
+https://v.cdnlz11.com/20231209/18619_3692073e/index.m3u8
+#EXTINF:-1 group-title="电影02",驱魔人前传2005(美国恐怖片)
+https://v.cdnlz11.com/20231211/18642_db3c9879/index.m3u8
+#EXTINF:-1 group-title="电影03",恐怖之森3(日本恐怖片)
+https://v.cdnlz17.com/20231204/63611_f6c26e09/index.m3u8
+#EXTINF:-1 group-title="电影02",涅槃咒(越南恐怖片)
+https://v.cdnlz4.com/20231205/26195_3d35a74c/index.m3u8
+#EXTINF:-1 group-title="电影02",林中野兽2014(美国恐怖片)
+https://v.cdnlz11.com/20231207/18583_0a7c56b0/index.m3u8
+#EXTINF:-1 group-title="电影03",恐怖之森2(日本恐怖片)
+https://v.cdnlz17.com/20231204/63610_a088733b/index.m3u8
+#EXTINF:-1 group-title="电影03",恐怖之森(日本恐怖片)
+https://v.cdnlz17.com/20231204/63612_dc80634e/index.m3u8
+#EXTINF:-1 group-title="电影03",边陲(美国恐怖片)
+https://v.cdnlz17.com/20231205/63659_011033d0/index.m3u8
+#EXTINF:-1 group-title="电影03",红衣小女孩2(台湾恐怖片)
+https://v.cdnlz11.com/20231206/18577_3aff7d74/index.m3u8
+#EXTINF:-1 group-title="电影03",红衣小女孩(台湾恐怖片)
+https://v.cdnlz11.com/20231206/18576_0fb78560/index.m3u8
+#EXTINF:-1 group-title="电影03",骑弹飞行(美国恐怖片)
+https://v.cdnlz11.com/20231206/18567_d8559d61/index.m3u8
+#EXTINF:-1 group-title="电影03",鬼天使(法国恐怖片)
+https://v.cdnlz11.com/20231205/18546_7c3751eb/index.m3u8
+#EXTINF:-1 group-title="电影03",零号嫌疑犯(英国恐怖片)
+https://v.cdnlz11.com/20231205/18544_8c2ea953/index.m3u8
+#EXTINF:-1 group-title="电影03",纸新娘(大陆恐怖片)
+https://v.cdnlz11.com/20231203/18522_36fc5a46/index.m3u8
+#EXTINF:-1 group-title="电影03",涉谷怪谈(日本恐怖片)
+https://v.cdnlz11.com/20231203/18520_89c47e25/index.m3u8
+#EXTINF:-1 group-title="电影03",涉谷怪谈2(日本恐怖片)
+https://v.cdnlz11.com/20231203/18519_41775141/index.m3u8
+#EXTINF:-1 group-title="电影03",死亡写真【粤语】(香港恐怖片)
+https://v.cdnlz11.com/20231203/18515_05eaac41/index.m3u8
+#EXTINF:-1 group-title="电影03",三更2【粤语】(香港恐怖片)
+https://v.cdnlz11.com/20231203/18510_29785772/index.m3u8
+#EXTINF:-1 group-title="电影03",咒怨2002(日本恐怖片)
+https://v.cdnlz11.com/20231202/18502_a47fabee/index.m3u8
+#EXTINF:-1 group-title="电影03",黑色星期五2009(美国恐怖片)
+https://v.cdnlz17.com/20231125/63082_35b9090b/index.m3u8
+#EXTINF:-1 group-title="电影03",墓地邂逅2(加拿大恐怖片)
+https://v.cdnlz17.com/20231125/63081_d0883828/index.m3u8
+#EXTINF:-1 group-title="电影03",巫蛊人偶(泰国恐怖片)
+https://v1.cdnlz1.com/20231129/24249_1b043b66/index.m3u8
+#EXTINF:-1 group-title="电影03",新死亡列车(加拿大恐怖片)
+https://v.cdnlz4.com/20231128/26184_e6390baf/index.m3u8
+#EXTINF:-1 group-title="电影03",恶之入骨(美国恐怖片)
+https://v.cdnlz11.com/20231130/18485_85616221/index.m3u8
+#EXTINF:-1 group-title="电影03",死亡低语2019(印度尼西亚 / 韩国恐怖片)
+https://vip.lzcdn2.com/20220605/8527_4d2c9163/index.m3u8
+#EXTINF:-1 group-title="电影03",美国黑骇客(美国恐怖片)
+https://v.cdnlz4.com/20231128/26177_8ff5512f/index.m3u8
+#EXTINF:-1 group-title="电影03",替身纸人(大陆恐怖片)
+https://v1.cdnlz1.com/20231128/24240_482278ee/index.m3u8
+#EXTINF:-1 group-title="电影03",科学怪鱼(美国恐怖片)
+https://v.cdnlz11.com/20231128/18456_fad6f751/index.m3u8
+#EXTINF:-1 group-title="电影03",丹皮尔(意大利恐怖片)
+https://v.cdnlz11.com/20231128/18455_be24864d/index.m3u8
+#EXTINF:-1 group-title="电影03",十字架2004(比利时/法国/卢森堡恐怖片)
+https://v.cdnlz11.com/20231128/18454_ef9e0b2e/index.m3u8
+#EXTINF:-1 group-title="电影03",恶魔修女(美国恐怖片)
+https://v.cdnlz4.com/20231121/26166_bd00954a/index.m3u8
+#EXTINF:-1 group-title="电影03",搭车人2：我在等你来(美国恐怖片)
+https://v.cdnlz11.com/20231126/18437_7823bc2e/index.m3u8
+#EXTINF:-1 group-title="电影03",撞邪（大陆恐怖片）
+https://v.cdnlz2.com/20231125/27021_6009a547/index.m3u8
+#EXTINF:-1 group-title="电影03",恐怖新娘（俄罗斯恐怖片）
+https://v.cdnlz11.com/20231125/18428_8953f395/index.m3u8
