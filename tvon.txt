@@ -138,17 +138,18 @@ CCTV-Culture of Quality S,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=te
 CCTV-Billiards (1080p),http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #genre#苏州
+*苏州*吴江新闻综合,https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
+*苏州*电影娱乐信息,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+*苏州*文化生活,http://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 *苏州*文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 *苏州*新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+*苏州*新闻综合,http://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 *苏州*生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+*苏州*生活资讯,http://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 *苏州*社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+*苏州*社会经济,http://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-苏州文化生活,http://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-苏州新闻综合,http://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-苏州生活资讯,http://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-苏州电影娱乐信息,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-苏州社会经济,http://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 #genre#徐州
 徐州一套,http://stream3.huaihai.tv/xz4t/sd/live.m3u8
 徐州三套,http://stream3.huaihai.tv/xz3t/sd/live.m3u8
